@@ -1,0 +1,19 @@
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.*
+
+# Spring Boot
+backend/target/
+
+# H2 Database
+*.mv.db
+*.trace.db
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
